@@ -25,20 +25,21 @@ I am a 4th-year student at **Al-Farabi Kazakh National University**, specializin
 
 ## 💼 Featured Projects
 
+### 🛍️ [46POS — Smart Retail Solution](https://github.com/Shirinshoh7/46PosSystem)
+**The Challenge:** Creating a stable POS system capable of working without an internet connection.
+**The Solution:** Architected an "Offline-First" mechanism where data is stored locally and synchronized with a central PostgreSQL server whenever the connection is restored.
+**Stack:** `Flutter`, `PostgreSQL`.
+
+### 🌡️ [Intelligent Climate Monitoring (IoT)](https://github.com/Shirinshoh7/Microclimate-System)
+**The Challenge:** Predicting indoor air quality trends.
+**The Solution:** Linked ESP32 sensors with a FastAPI backend. Implemented the **Holt-Winters mathematical model** to analyze trends and provide 24-hour climate forecasts.
+**Stack:** `Python`, `FastAPI`, `IoT/ESP32`, `Predictive Analytics`.
+
 ### 🎫 [46Navbat — Queue Management System](https://github.com/Shirinshoh7/46Navbat)
 **The Challenge:** Automating chaotic customer flows in service centers.
 **The Solution:** Developed a .NET 9 REST API and integrated SignalR for real-time dashboard updates without page reloads. Implemented a custom ticket generation logic based on service categories.
 **Stack:** `.NET 9`, `SignalR`, `PostgreSQL`, `Docker`.
 
-### 🛍️ [46POS — Smart Retail Solution](https://github.com/Shirinshoh7/46POS)
-**The Challenge:** Creating a stable POS system capable of working without an internet connection.
-**The Solution:** Architected an "Offline-First" mechanism where data is stored locally and synchronized with a central PostgreSQL server whenever the connection is restored.
-**Stack:** `Flutter`, `PostgreSQL`.
-
-### 🌡️ [Intelligent Climate Monitoring (IoT)](https://github.com/Shirinshoh7)
-**The Challenge:** Predicting indoor air quality trends.
-**The Solution:** Linked ESP32 sensors with a FastAPI backend. Implemented the **Holt-Winters mathematical model** to analyze trends and provide 24-hour climate forecasts.
-**Stack:** `Python`, `FastAPI`, `IoT/ESP32`, `Predictive Analytics`.
 
 ---
 
@@ -47,5 +48,5 @@ I am a 4th-year student at **Al-Farabi Kazakh National University**, specializin
 <p align="left">
 <a href="https://linkedin.com/in/shirinshoh-badalov" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://t.me/shirinshoh" target="blank"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-<a href="mailto:badalov.dev@gmail.com" target="blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="mailto:badalovshirinshoh29@gmail.com" target="blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
