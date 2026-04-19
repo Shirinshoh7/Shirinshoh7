@@ -1,65 +1,51 @@
 # Hi, I'm Shirinshoh 👋
 
-### .NET Backend Developer | Intelligent Control Systems Specialist
+### .NET Backend Developer 
 
-I am a 4th-year student at **Al-Farabi Kazakh National University**, specializing in **Intelligent Control Systems**. I focus on bridging the gap between complex backend architectures and smart hardware solutions.
-
----
-
-## 🚀 About Me & My Mindset
-
-- 🎓 **Al-Farabi Kazakh National University** | Intelligent Control Systems
-- 💡 **Problem Solver:** I don't just write code; I focus on solving business problems and suggesting efficient ideas.
-- ⚡ **Adaptive & Fast Learner:** I can quickly dive into new technologies and adapt to project requirements.
-- 🧠 **Beyond Coding:** I enjoy brainstorming architectural solutions and optimizing processes to make products better.
+I am a 4th-year student at **Al-Farabi Kazakh National University**, specializing in **Intelligent Control Systems**. My expertise lies at the intersection of robust backend engineering and smart automation (IoT) solutions.
 
 ---
 
-## 🛠 Tech Stack
+## 🚀 Engineering Mindset
 
-### 🖥 Backend & Infrastructure
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### 📱 Mobile & IoT
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=yellow)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+* **Systems Approach:** My background in control systems allows me to view software as a mechanism where every component must be optimized for reliability and performance.
+* **Backend Focused:** My core stack is **.NET 9**. I enjoy architecting complex APIs, working with Docker, and optimizing PostgreSQL databases.
+* **Adaptive Developer:** I focus on solving problems, not just learning tools. If a project requires Python for AI or Flutter for mobile interfaces, I integrate them seamlessly into the ecosystem.
 
 ---
 
-## 🛠 Featured Projects & Case Studies
+## 🏗 Tech Stack
+
+* **Backend:** C#, .NET 9, ASP.NET Core Web API, SignalR, Entity Framework Core.
+* **Database & Infrastructure:** PostgreSQL, Docker, Redis, RESTful APIs.
+* **IoT & Fast API:** Python (FastAPI), Asyncio, ESP32 integration, MQTT.
+* **Mobile:** Flutter (Dart) for cross-platform automation interfaces.
+
+---
+
+## 💼 Featured Projects
 
 ### 🎫 [46Navbat — Queue Management System](https://github.com/Shirinshoh7/46Navbat)
-> **Role:** Backend Engineer | **Focus:** System Architecture & Logic
-* **The Problem:** High customer waiting times and chaotic service flow in service centers.
-* **The Solution:** Built a high-load REST API to manage real-time ticketing logic and operator dashboards.
-* **Stack:** `C#`, `ASP.NET Core`, `Docker`, `PostgreSQL`.
-* 🚀 **Status:** Active Development
+**The Challenge:** Automating chaotic customer flows in service centers.
+**The Solution:** Developed a .NET 9 REST API and integrated SignalR for real-time dashboard updates without page reloads. Implemented a custom ticket generation logic based on service categories.
+**Stack:** `.NET 9`, `SignalR`, `PostgreSQL`, `Docker`.
 
-### 💳 [46POS — Smart Retail Solution](https://github.com/Shirinshoh7/46POS)
-> **Role:** Fullstack Developer | **Focus:** Data Synchronization & UI/UX
-* **The Problem:** Retailers need to process transactions and manage stock even with unstable internet.
-* **The Solution:** Developed an "Offline-First" mechanism using Flutter and local DB with background sync to .NET backend.
-* **Stack:** `Flutter`, `.NET 8`, `PostgreSQL`, `Entity Framework`.
-* 🏁 **Status:** Production Ready
+### 🛍️ [46POS — Smart Retail Solution](https://github.com/Shirinshoh7/46POS)
+**The Challenge:** Creating a stable POS system capable of working without an internet connection.
+**The Solution:** Architected an "Offline-First" mechanism where data is stored locally and synchronized with a central PostgreSQL server whenever the connection is restored.
+**Stack:** `Flutter`, `PostgreSQL`.
 
-### 🌡 [Intelligent Air Monitoring](https://github.com/Shirinshoh7)
-> **Role:** IoT & Data Engineer | **Focus:** Intelligent Control Systems
-* **The Problem:** Detecting and predicting indoor environmental changes based on sensor data.
-* **The Solution:** Integrated ESP32 sensors with a Python forecasting engine (Holt Method) for real-time analysis.
-* **Stack:** `Python`, `FastAPI`, `IoT/ESP32`, `Data Forecasting`.
-* 🧠 **Status:** Research & Prototype
+### 🌡️ [Intelligent Climate Monitoring (IoT)](https://github.com/Shirinshoh7)
+**The Challenge:** Predicting indoor air quality trends.
+**The Solution:** Linked ESP32 sensors with a FastAPI backend. Implemented the **Holt-Winters mathematical model** to analyze trends and provide 24-hour climate forecasts.
+**Stack:** `Python`, `FastAPI`, `IoT/ESP32`, `Predictive Analytics`.
 
 ---
 
-## 📫 Contact Me
+## 📫 Connect with me
 
 <p align="left">
-<a href="https://t.me/your_username" target="blank"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-<a href="mailto:your.email@example.com" target="blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://linkedin.com/in/shirinshoh-badalov" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://t.me/shirinshoh" target="blank"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+<a href="mailto:badalov.dev@gmail.com" target="blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
